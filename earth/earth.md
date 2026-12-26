@@ -2,7 +2,7 @@
 
 ## Destination
 
- 
+ ~~~
                                          [THE BLAST] ---> [DEVILS' LAIR]
                                               ^
                                               |
@@ -30,7 +30,7 @@
                   [JOVIAN COMPLEX]            (Bunker RAS-2 & Seraphim 
                                                Vault branch East off 
                                                   Forgotten Shore)
-
+~~~
 
 ## Missions
 
