@@ -1,7 +1,9 @@
-# Vostok Observatory - Iron Temple
+# Earth - Russia - Vostok Observatory and The Iron Temple
 
 ## Destination
 
-## Missions
 
-##  
+
+## Mission
+
+### King of The Mountain
