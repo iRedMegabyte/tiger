@@ -5,5 +5,7 @@ Research on Tiger
 
 ## Destinations
 
-[](!earth\earth.md)
+| [Earth](/earth/earth.md) | Luna | Venus | Mars | Reef | Saturn |
+| --- | --- | --- | --- | --- | --- |
+| x | x | x | x | x | x |
 
